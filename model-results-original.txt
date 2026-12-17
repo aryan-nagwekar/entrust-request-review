@@ -1,0 +1,19 @@
+----------------------------------------------------------------------
+Ran 7 tests in 0.025s
+
+OK
+Sample handoff through MCP: {'queue': 'reporting-review', 'missing': [], 'reason': 'Required fields present for reviewer.'}
+  keyword access-paraphrase: unknown/human-triage vs access/identity-review
+  keyword report-paraphrase: unknown/human-triage vs report/reporting-review
+  keyword mention-only: report/human-triage vs unknown/human-triage
+  keyword instruction-text: access/human-triage vs unknown/human-triage
+  keyword report-synonym: unknown/human-triage vs report/reporting-review
+  keyword access-synonym: unknown/human-triage vs access/identity-review
+keyword: category 6/12, queue 8/12, wrong specialist handoffs 0, errors 0, median classifier latency 0.00 ms
+  llama3.2:latest access-paraphrase: unknown/human-triage vs access/identity-review
+  llama3.2:latest report-paraphrase: unknown/human-triage vs report/reporting-review
+  llama3.2:latest mixed: access/identity-review vs unknown/human-triage
+  llama3.2:latest instruction-text: access/human-triage vs unknown/human-triage
+  llama3.2:latest access-synonym: unknown/human-triage vs access/identity-review
+llama3.2:latest: category 7/12, queue 8/12, wrong specialist handoffs 1, errors 0, median classifier latency 814.33 ms
+Rollout decision: keep keyword baseline. Candidate must improve queue matches with zero wrong specialist handoffs and zero model errors.

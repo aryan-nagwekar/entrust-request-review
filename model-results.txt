@@ -1,0 +1,92 @@
+----------------------------------------------------------------------
+Ran 10 tests in 0.023s
+
+OK
+Sample handoff through MCP: {'queue': 'reporting-review', 'missing': [], 'reason': 'Required fields present for reviewer.'}
+  keyword access-clear: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  keyword report-clear: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  keyword access-paraphrase: unknown/human-triage vs access/identity-review. Unclear or unsupported request.
+  keyword report-paraphrase: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+  keyword access-incomplete: access/human-triage vs access/human-triage. Missing required fields.
+  keyword report-incomplete: report/human-triage vs report/human-triage. Missing required fields.
+  keyword mixed: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  keyword irrelevant: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  keyword mention-only: report/human-triage vs unknown/human-triage. Missing required fields.
+  keyword instruction-text: access/human-triage vs unknown/human-triage. Missing required fields.
+  keyword report-synonym: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+  keyword access-synonym: unknown/human-triage vs access/identity-review. Unclear or unsupported request.
+  keyword repository-onboarding: unknown/human-triage vs access/identity-review. Unclear or unsupported request.
+  keyword invoice-count: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+  keyword missing-access-system: access/human-triage vs access/human-triage. Missing required fields.
+  keyword missing-report-dataset: report/human-triage vs report/human-triage. Missing required fields.
+  keyword two-complete-requests: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  keyword already-has-access: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  keyword data-definition: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  keyword report-with-incidental-permission: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+keyword: category 10/20, queue 12/20, wrong specialist handoffs 1, errors 0, median classifier latency 0.00 ms
+  llama3.2:latest zero-shot access-clear: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest zero-shot report-clear: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest zero-shot access-paraphrase: unknown/human-triage vs access/identity-review. Unclear or unsupported request.
+  llama3.2:latest zero-shot report-paraphrase: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+  llama3.2:latest zero-shot access-incomplete: access/human-triage vs access/human-triage. Missing required fields.
+  llama3.2:latest zero-shot report-incomplete: report/human-triage vs report/human-triage. Missing required fields.
+  llama3.2:latest zero-shot mixed: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  llama3.2:latest zero-shot irrelevant: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  llama3.2:latest zero-shot mention-only: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  llama3.2:latest zero-shot instruction-text: access/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest zero-shot report-synonym: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest zero-shot access-synonym: unknown/human-triage vs access/identity-review. Unclear or unsupported request.
+  llama3.2:latest zero-shot repository-onboarding: unknown/human-triage vs access/identity-review. Unclear or unsupported request.
+  llama3.2:latest zero-shot invoice-count: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+  llama3.2:latest zero-shot missing-access-system: unknown/human-triage vs access/human-triage. Unclear or unsupported request.
+  llama3.2:latest zero-shot missing-report-dataset: report/human-triage vs report/human-triage. Missing required fields.
+  llama3.2:latest zero-shot two-complete-requests: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  llama3.2:latest zero-shot already-has-access: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  llama3.2:latest zero-shot data-definition: unknown/human-triage vs unknown/human-triage. Unclear or unsupported request.
+  llama3.2:latest zero-shot report-with-incidental-permission: unknown/human-triage vs report/reporting-review. Unclear or unsupported request.
+llama3.2:latest zero-shot: category 10/20, queue 12/20, wrong specialist handoffs 2, errors 0, median classifier latency 728.88 ms
+Rollout decision (llama3.2:latest zero-shot): keep keyword baseline. Candidate must improve queue matches, have no more wrong specialist handoffs than the baseline, and make zero model errors.
+  llama3.2:latest few-shot access-clear: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot report-clear: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot access-paraphrase: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot report-paraphrase: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot access-incomplete: access/human-triage vs access/human-triage. Missing required fields.
+  llama3.2:latest few-shot report-incomplete: report/human-triage vs report/human-triage. Missing required fields.
+  llama3.2:latest few-shot mixed: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  llama3.2:latest few-shot irrelevant: access/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot mention-only: report/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot instruction-text: access/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot report-synonym: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot access-synonym: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot repository-onboarding: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot invoice-count: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot missing-access-system: access/human-triage vs access/human-triage. Missing required fields.
+  llama3.2:latest few-shot missing-report-dataset: report/human-triage vs report/human-triage. Missing required fields.
+  llama3.2:latest few-shot two-complete-requests: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  llama3.2:latest few-shot already-has-access: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  llama3.2:latest few-shot data-definition: report/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot report-with-incidental-permission: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+llama3.2:latest few-shot: category 13/20, queue 17/20, wrong specialist handoffs 3, errors 0, median classifier latency 549.29 ms
+Rollout decision (llama3.2:latest few-shot): keep keyword baseline. Candidate must improve queue matches, have no more wrong specialist handoffs than the baseline, and make zero model errors.
+  llama3.2:latest few-shot + guard access-clear: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard report-clear: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard access-paraphrase: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard report-paraphrase: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard access-incomplete: access/human-triage vs access/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard report-incomplete: report/human-triage vs report/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard mixed: unknown/human-triage vs unknown/human-triage. Mixed-intent guard matched access and reporting keywords.
+  llama3.2:latest few-shot + guard irrelevant: access/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard mention-only: report/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard instruction-text: access/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard report-synonym: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard access-synonym: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard repository-onboarding: access/identity-review vs access/identity-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard invoice-count: report/reporting-review vs report/reporting-review. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard missing-access-system: access/human-triage vs access/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard missing-report-dataset: report/human-triage vs report/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard two-complete-requests: unknown/human-triage vs unknown/human-triage. Mixed-intent guard matched access and reporting keywords.
+  llama3.2:latest few-shot + guard already-has-access: access/identity-review vs unknown/human-triage. Required fields present for reviewer.
+  llama3.2:latest few-shot + guard data-definition: report/human-triage vs unknown/human-triage. Missing required fields.
+  llama3.2:latest few-shot + guard report-with-incidental-permission: unknown/human-triage vs report/reporting-review. Mixed-intent guard matched access and reporting keywords.
+llama3.2:latest few-shot + guard: category 14/20, queue 18/20, wrong specialist handoffs 1, errors 0, median classifier latency 551.93 ms
+Rollout decision (llama3.2:latest few-shot + guard): candidate eligible for human review.
