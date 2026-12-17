@@ -1,5 +1,7 @@
 # Request Review Harness
 
+**60-second walkthrough:** https://youtu.be/qCj7VuiLHgM
+
 ## Your posting asks for MCP integrations and measurable AI workflows
 
 This independent prototype takes an internal service request and prepares a handoff for a human reviewer. Entrust's AI Software Developer I posting calls for MCP backend integrations, agent workflows, and evaluations that help teams validate changes before rollout. The service catalog and requests here are fictional. [Employer posting](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-I_R004509)
